@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/Sabri/Desktop/DEPI 5/Final Project/Churn_Project/Churn_Project/mlruns/1/models/m-6fb2f2d00e72456692c0c78fbf17e884/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.6
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.10.0
+    skops_trusted_types: null
+mlflow_version: 3.18.1
+model_id: m-6fb2f2d00e72456692c0c78fbf17e884
+model_size_bytes: 373449
+model_uuid: m-6fb2f2d00e72456692c0c78fbf17e884
+prompts: null
+run_id: 52c87d3cd55c49c2adae63412c6bb147
+utc_time_created: '2026-12-11 06:25:10.984296'

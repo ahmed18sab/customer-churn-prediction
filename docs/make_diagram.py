@@ -1,0 +1,30 @@
+import matplotlib; matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
+BLUE,ORANGE,AQUA,YEL,GREY="#257de0","#f47230","#00b894","#f2a600","#666666"
+fig,ax=plt.subplots(figsize=(15,8.2)); ax.set_xlim(0,15); ax.set_ylim(0,8.2); ax.axis("off")
+def box(x,y,w,h,title,lines,color):
+    ax.add_patch(FancyBboxPatch((x,y),w,h,boxstyle="round,pad=0.02,rounding_size=0.12",fc="white",ec=color,lw=2.2))
+    ax.add_patch(FancyBboxPatch((x,y+h-0.5),w,0.5,boxstyle="round,pad=0.02,rounding_size=0.12",fc=color,ec=color))
+    ax.text(x+w/2,y+h-0.25,title,ha="center",va="center",color="white",fontweight="bold",fontsize=10.5)
+    ax.text(x+0.12,y+h-0.62,"\n".join(lines),ha="left",va="top",fontsize=8.6,color="#191919",linespacing=1.45)
+def arrow(x1,y1,x2,y2,c=GREY):
+    ax.add_patch(FancyArrowPatch((x1,y1),(x2,y2),arrowstyle="-|>",mutation_scale=16,lw=1.8,color=c))
+ax.text(7.5,7.9,"Customer Churn Prediction: end-to-end workflow",ha="center",fontsize=15,fontweight="bold")
+box(0.2,5.2,2.7,2.2,"1. DATA",["Kaggle churn dataset","training: 440,833 rows","testing: 64,374 rows","12 columns, target = Churn"],BLUE)
+box(3.3,5.2,2.9,2.2,"2. CLEAN  (data_prep.py)",["snake_case names","drop empty/duplicate rows","fix text + data types","drop CustomerID"],BLUE)
+box(6.6,5.2,2.9,2.2,"3. EDA  (eda.py)",["Pandas + Matplotlib + Seaborn","churn balance, distributions","correlation, train vs test","7 EDA figures"],AQUA)
+box(9.9,5.2,2.3,2.2,"4. SPLIT",["80% train  (352,665)","20% held-out (88,167)","stratified by churn","+ separate testing file"],BLUE)
+box(12.5,5.2,2.3,2.2,"5. PIPELINE",["features.py","impute -> scale ->","one-hot encode","(same code at serving)"],ORANGE)
+for a,b in [(2.9,3.3),(6.2,6.6),(9.5,9.9),(12.2,12.5)]: arrow(a,6.3,b,6.3)
+box(0.2,2.3,3.4,2.2,"6. FEATURE ENGINEERING",["avg_monthly_spend","support_calls_per_month","usage_per_spend, engagement_score","tenure_group, age_group"],ORANGE)
+box(4.0,2.3,4.1,2.2,"7. EXPERIMENTS  (train.py)",["5 models: LogReg, Tree, KNN, SVM,","Gradient Boosting","class imbalance | over/underfit","feature selection | PCA | tuning"],ORANGE)
+box(8.5,2.3,3.1,2.2,"8. TRACK  (MLflow)",["params, metrics, plots","one run per experiment","model registry:","churn-classifier"],YEL)
+box(12.0,2.3,2.8,2.2,"9. FINAL MODEL",["Gradient Boosting","pipeline saved as","final_model.joblib","+ evaluation plots"],AQUA)
+for a,b in [(3.6,4.0),(8.1,8.5),(11.6,12.0)]: arrow(a,3.4,b,3.4)
+arrow(13.65,5.2,3.9,4.55,c="#b3b3b3"); ax.text(8.8,5.0,"features are built inside the pipeline, then fed to the experiments",fontsize=8,color=GREY,ha="center")
+box(0.2,0.1,4.6,1.7,"10. USE IT",["predict.py -> retention_priority_list.csv","High / Medium / Low risk per customer"],AQUA)
+box(5.2,0.1,4.6,1.7,"11. OPTIONAL: AZURE ML",["managed online endpoint","score.py + deploy_azureml.py (REST API)"],GREY)
+box(10.2,0.1,4.6,1.7,"12. REPORTS",["EDA report, model comparison report","README, study guide, slides"],BLUE)
+arrow(13.4,2.3,2.5,1.85); arrow(13.4,2.3,7.5,1.85); arrow(13.4,2.3,12.5,1.85)
+fig.savefig("docs/architecture_diagram.png",dpi=160,bbox_inches="tight")

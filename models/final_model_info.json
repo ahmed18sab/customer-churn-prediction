@@ -1,0 +1,27 @@
+{
+  "name": "GradientBoosting (baseline)",
+  "features_expected": [
+    "age",
+    "gender",
+    "tenure",
+    "usage_frequency",
+    "support_calls",
+    "payment_delay",
+    "subscription_type",
+    "contract_length",
+    "total_spend",
+    "last_interaction"
+  ],
+  "metrics": {
+    "test_accuracy": 0.9999,
+    "test_precision": 1.0,
+    "test_recall": 0.9998,
+    "test_f1": 0.9999,
+    "test_roc_auc": 1.0,
+    "external_accuracy": 0.5034,
+    "external_precision": 0.4882,
+    "external_recall": 0.9988,
+    "external_f1": 0.6558,
+    "external_roc_auc": 0.6846
+  }
+}

@@ -1,0 +1,744 @@
+{
+  "split": {
+    "train_rows": 352665,
+    "test_rows": 88167,
+    "external_rows": 64374
+  },
+  "baseline": {
+    "LogisticRegression": {
+      "train_accuracy": 0.9259,
+      "train_precision": 0.9561,
+      "train_recall": 0.9112,
+      "train_f1": 0.9331,
+      "test_accuracy": 0.9261,
+      "test_precision": 0.9548,
+      "test_recall": 0.913,
+      "test_f1": 0.9334,
+      "test_roc_auc": 0.9753,
+      "f1_gap_train_minus_test": -0.0003,
+      "fit_seconds": 1.85,
+      "predict_seconds": 0.15,
+      "external_accuracy": 0.5519,
+      "external_precision": 0.5141,
+      "external_recall": 0.9891,
+      "external_f1": 0.6765,
+      "external_roc_auc": 0.6574
+    },
+    "DecisionTree": {
+      "train_accuracy": 1.0,
+      "train_precision": 1.0,
+      "train_recall": 1.0,
+      "train_f1": 1.0,
+      "test_accuracy": 0.9999,
+      "test_precision": 0.9999,
+      "test_recall": 0.9999,
+      "test_f1": 0.9999,
+      "test_roc_auc": 0.9999,
+      "f1_gap_train_minus_test": 0.0001,
+      "fit_seconds": 2.83,
+      "predict_seconds": 0.15,
+      "external_accuracy": 0.5033,
+      "external_precision": 0.4881,
+      "external_recall": 0.9987,
+      "external_f1": 0.6557,
+      "external_roc_auc": 0.5281
+    },
+    "KNN": {
+      "train_accuracy": 0.9263,
+      "train_precision": 0.9944,
+      "train_recall": 0.875,
+      "train_f1": 0.9309,
+      "test_accuracy": 0.9165,
+      "test_precision": 0.9923,
+      "test_recall": 0.8595,
+      "test_f1": 0.9211,
+      "test_roc_auc": 0.9859,
+      "f1_gap_train_minus_test": 0.0098,
+      "fit_seconds": 0.14,
+      "predict_seconds": 2.53,
+      "external_accuracy": 0.5778,
+      "external_precision": 0.5296,
+      "external_recall": 0.9708,
+      "external_f1": 0.6854,
+      "external_roc_auc": 0.6698
+    },
+    "SVM": {
+      "train_accuracy": 0.9727,
+      "train_precision": 0.9949,
+      "train_recall": 0.9569,
+      "train_f1": 0.9755,
+      "test_accuracy": 0.9659,
+      "test_precision": 0.9902,
+      "test_recall": 0.9494,
+      "test_f1": 0.9693,
+      "test_roc_auc": 0.995,
+      "f1_gap_train_minus_test": 0.0062,
+      "fit_seconds": 1.11,
+      "predict_seconds": 10.91,
+      "external_accuracy": 0.5334,
+      "external_precision": 0.5038,
+      "external_recall": 0.9949,
+      "external_f1": 0.6689,
+      "external_roc_auc": 0.6771
+    },
+    "GradientBoosting": {
+      "train_accuracy": 1.0,
+      "train_precision": 1.0,
+      "train_recall": 1.0,
+      "train_f1": 1.0,
+      "test_accuracy": 0.9999,
+      "test_precision": 1.0,
+      "test_recall": 0.9998,
+      "test_f1": 0.9999,
+      "test_roc_auc": 1.0,
+      "f1_gap_train_minus_test": 0.0001,
+      "fit_seconds": 3.08,
+      "predict_seconds": 0.37,
+      "external_accuracy": 0.5034,
+      "external_precision": 0.4882,
+      "external_recall": 0.9988,
+      "external_f1": 0.6558,
+      "external_roc_auc": 0.6846
+    }
+  },
+  "class_counts_train": {
+    "1": 199999,
+    "0": 152666
+  },
+  "imbalance": {
+    "LogisticRegression": {
+      "train_accuracy": 0.9261,
+      "train_precision": 0.9672,
+      "train_recall": 0.9002,
+      "train_f1": 0.9325,
+      "test_accuracy": 0.9253,
+      "test_precision": 0.9652,
+      "test_recall": 0.9008,
+      "test_f1": 0.9319,
+      "test_roc_auc": 0.9751,
+      "f1_gap_train_minus_test": 0.0006,
+      "fit_seconds": 2.0,
+      "predict_seconds": 0.26
+    },
+    "DecisionTree": {
+      "train_accuracy": 0.9975,
+      "train_precision": 1.0,
+      "train_recall": 0.9955,
+      "train_f1": 0.9978,
+      "test_accuracy": 0.998,
+      "test_precision": 0.9999,
+      "test_recall": 0.9965,
+      "test_f1": 0.9982,
+      "test_roc_auc": 0.9993,
+      "f1_gap_train_minus_test": -0.0004,
+      "fit_seconds": 3.24,
+      "predict_seconds": 0.15
+    },
+    "SVM": {
+      "train_accuracy": 0.9709,
+      "train_precision": 0.9969,
+      "train_recall": 0.9516,
+      "train_f1": 0.9737,
+      "test_accuracy": 0.9642,
+      "test_precision": 0.9932,
+      "test_recall": 0.9433,
+      "test_f1": 0.9676,
+      "test_roc_auc": 0.9951,
+      "f1_gap_train_minus_test": 0.0061,
+      "fit_seconds": 1.15,
+      "predict_seconds": 11.18
+    },
+    "GradientBoosting": {
+      "train_accuracy": 1.0,
+      "train_precision": 1.0,
+      "train_recall": 1.0,
+      "train_f1": 1.0,
+      "test_accuracy": 1.0,
+      "test_precision": 1.0,
+      "test_recall": 0.9999,
+      "test_f1": 1.0,
+      "test_roc_auc": 1.0,
+      "f1_gap_train_minus_test": 0.0,
+      "fit_seconds": 3.02,
+      "predict_seconds": 0.32
+    }
+  },
+  "tree_depth_sweep": [
+    {
+      "max_depth": 1,
+      "label": "1",
+      "train_f1": 0.7216,
+      "test_f1": 0.7221
+    },
+    {
+      "max_depth": 2,
+      "label": "2",
+      "train_f1": 0.8736,
+      "test_f1": 0.8735
+    },
+    {
+      "max_depth": 3,
+      "label": "3",
+      "train_f1": 0.9264,
+      "test_f1": 0.9261
+    },
+    {
+      "max_depth": 4,
+      "label": "4",
+      "train_f1": 0.9595,
+      "test_f1": 0.9597
+    },
+    {
+      "max_depth": 5,
+      "label": "5",
+      "train_f1": 0.9803,
+      "test_f1": 0.9797
+    },
+    {
+      "max_depth": 6,
+      "label": "6",
+      "train_f1": 0.9806,
+      "test_f1": 0.9798
+    },
+    {
+      "max_depth": 8,
+      "label": "8",
+      "train_f1": 0.9945,
+      "test_f1": 0.9946
+    },
+    {
+      "max_depth": 10,
+      "label": "10",
+      "train_f1": 0.9978,
+      "test_f1": 0.9982
+    },
+    {
+      "max_depth": 12,
+      "label": "12",
+      "train_f1": 0.9994,
+      "test_f1": 0.9994
+    },
+    {
+      "max_depth": 15,
+      "label": "15",
+      "train_f1": 1.0,
+      "test_f1": 0.9999
+    },
+    {
+      "max_depth": 20,
+      "label": "20",
+      "train_f1": 1.0,
+      "test_f1": 0.9999
+    },
+    {
+      "max_depth": 25,
+      "label": "25",
+      "train_f1": 1.0,
+      "test_f1": 0.9999
+    },
+    {
+      "max_depth": 40,
+      "label": "None",
+      "train_f1": 1.0,
+      "test_f1": 0.9999
+    }
+  ],
+  "knn_k_sweep": [
+    {
+      "k": 1,
+      "train_f1": 1.0,
+      "test_f1": 0.907
+    },
+    {
+      "k": 3,
+      "train_f1": 0.9557,
+      "test_f1": 0.9147
+    },
+    {
+      "k": 5,
+      "train_f1": 0.9429,
+      "test_f1": 0.9181
+    },
+    {
+      "k": 9,
+      "train_f1": 0.9301,
+      "test_f1": 0.9124
+    },
+    {
+      "k": 15,
+      "train_f1": 0.9204,
+      "test_f1": 0.9091
+    },
+    {
+      "k": 25,
+      "train_f1": 0.9118,
+      "test_f1": 0.9022
+    },
+    {
+      "k": 51,
+      "train_f1": 0.9007,
+      "test_f1": 0.8945
+    },
+    {
+      "k": 101,
+      "train_f1": 0.8902,
+      "test_f1": 0.8856
+    }
+  ],
+  "learning_curve": [
+    {
+      "train_rows": 2000,
+      "train_f1": 1.0,
+      "test_f1": 0.9839
+    },
+    {
+      "train_rows": 10000,
+      "train_f1": 1.0,
+      "test_f1": 0.9988
+    },
+    {
+      "train_rows": 50000,
+      "train_f1": 0.9999,
+      "test_f1": 0.9997
+    },
+    {
+      "train_rows": 150000,
+      "train_f1": 1.0,
+      "test_f1": 0.9999
+    },
+    {
+      "train_rows": 352665,
+      "train_f1": 1.0,
+      "test_f1": 0.9999
+    }
+  ],
+  "feature_scores": [
+    {
+      "feature": "total_spend",
+      "anova_f": 6913.5486,
+      "mutual_info": 0.4213
+    },
+    {
+      "feature": "support_calls",
+      "anova_f": 15210.2942,
+      "mutual_info": 0.2478
+    },
+    {
+      "feature": "support_calls_per_month",
+      "anova_f": 1292.1739,
+      "mutual_info": 0.1836
+    },
+    {
+      "feature": "contract_length_Monthly",
+      "anova_f": 7016.8627,
+      "mutual_info": 0.1308
+    },
+    {
+      "feature": "age",
+      "anova_f": 1557.1309,
+      "mutual_info": 0.13
+    },
+    {
+      "feature": "payment_delay",
+      "anova_f": 3245.9625,
+      "mutual_info": 0.122
+    },
+    {
+      "feature": "usage_per_spend",
+      "anova_f": 2363.9442,
+      "mutual_info": 0.1183
+    },
+    {
+      "feature": "avg_monthly_spend",
+      "anova_f": 34.3592,
+      "mutual_info": 0.0964
+    },
+    {
+      "feature": "age_group_60+",
+      "anova_f": 2022.908,
+      "mutual_info": 0.0444
+    },
+    {
+      "feature": "age_group_50-59",
+      "anova_f": 1794.663,
+      "mutual_info": 0.0295
+    },
+    {
+      "feature": "age_group_40-49",
+      "anova_f": 1235.4576,
+      "mutual_info": 0.0235
+    },
+    {
+      "feature": "contract_length_Quarterly",
+      "anova_f": 1003.5739,
+      "mutual_info": 0.0203
+    },
+    {
+      "feature": "gender_Female",
+      "anova_f": 962.0637,
+      "mutual_info": 0.0197
+    },
+    {
+      "feature": "gender_Male",
+      "anova_f": 962.0637,
+      "mutual_info": 0.0179
+    },
+    {
+      "feature": "contract_length_Annual",
+      "anova_f": 945.3761,
+      "mutual_info": 0.0149
+    },
+    {
+      "feature": "last_interaction",
+      "anova_f": 629.7726,
+      "mutual_info": 0.0134
+    },
+    {
+      "feature": "engagement_score",
+      "anova_f": 249.44,
+      "mutual_info": 0.0131
+    },
+    {
+      "feature": "age_group_30-39",
+      "anova_f": 495.5033,
+      "mutual_info": 0.0107
+    },
+    {
+      "feature": "subscription_type_Basic",
+      "anova_f": 7.0188,
+      "mutual_info": 0.0043
+    },
+    {
+      "feature": "tenure_group_25-36",
+      "anova_f": 20.4213,
+      "mutual_info": 0.0037
+    },
+    {
+      "feature": "tenure_group_49+",
+      "anova_f": 37.8239,
+      "mutual_info": 0.0033
+    },
+    {
+      "feature": "subscription_type_Premium",
+      "anova_f": 2.7436,
+      "mutual_info": 0.0027
+    },
+    {
+      "feature": "tenure_group_0-12",
+      "anova_f": 22.4249,
+      "mutual_info": 0.0015
+    },
+    {
+      "feature": "tenure_group_13-24",
+      "anova_f": 115.1836,
+      "mutual_info": 0.0011
+    },
+    {
+      "feature": "age_group_18-29",
+      "anova_f": 3.8097,
+      "mutual_info": 0.0008
+    },
+    {
+      "feature": "usage_frequency",
+      "anova_f": 84.8269,
+      "mutual_info": 0.0007
+    },
+    {
+      "feature": "tenure_group_37-48",
+      "anova_f": 16.7787,
+      "mutual_info": 0.0
+    },
+    {
+      "feature": "subscription_type_Standard",
+      "anova_f": 0.9148,
+      "mutual_info": 0.0
+    },
+    {
+      "feature": "tenure",
+      "anova_f": 113.6612,
+      "mutual_info": 0.0
+    }
+  ],
+  "feature_selection": [
+    {
+      "model": "LogisticRegression",
+      "k": 3,
+      "test_f1": 0.8883,
+      "test_auc": 0.9349
+    },
+    {
+      "model": "GradientBoosting",
+      "k": 3,
+      "test_f1": 0.9257,
+      "test_auc": 0.9488
+    },
+    {
+      "model": "LogisticRegression",
+      "k": 5,
+      "test_f1": 0.8981,
+      "test_auc": 0.9488
+    },
+    {
+      "model": "GradientBoosting",
+      "k": 5,
+      "test_f1": 0.9578,
+      "test_auc": 0.9731
+    },
+    {
+      "model": "LogisticRegression",
+      "k": 8,
+      "test_f1": 0.9215,
+      "test_auc": 0.9659
+    },
+    {
+      "model": "GradientBoosting",
+      "k": 8,
+      "test_f1": 0.9891,
+      "test_auc": 0.9908
+    },
+    {
+      "model": "LogisticRegression",
+      "k": 12,
+      "test_f1": 0.9217,
+      "test_auc": 0.966
+    },
+    {
+      "model": "GradientBoosting",
+      "k": 12,
+      "test_f1": 0.9902,
+      "test_auc": 0.9915
+    },
+    {
+      "model": "LogisticRegression",
+      "k": 29,
+      "test_f1": 0.9334,
+      "test_auc": 0.9753
+    },
+    {
+      "model": "GradientBoosting",
+      "k": 29,
+      "test_f1": 0.9999,
+      "test_auc": 1.0
+    }
+  ],
+  "pca": {
+    "n_components_95": 18,
+    "n_features": 29,
+    "rows": [
+      {
+        "model": "LogisticRegression",
+        "f1_without_pca": 0.9334,
+        "f1_with_pca": 0.9257,
+        "fit_s_without": 1.85,
+        "fit_s_with": 1.36,
+        "predict_s_without": 0.15,
+        "predict_s_with": 0.16
+      },
+      {
+        "model": "KNN",
+        "f1_without_pca": 0.9211,
+        "f1_with_pca": 0.9201,
+        "fit_s_without": 0.14,
+        "fit_s_with": 0.16,
+        "predict_s_without": 2.53,
+        "predict_s_with": 2.54
+      },
+      {
+        "model": "SVM",
+        "f1_without_pca": 0.9693,
+        "f1_with_pca": 0.9656,
+        "fit_s_without": 1.11,
+        "fit_s_with": 1.02,
+        "predict_s_without": 10.91,
+        "predict_s_with": 11.82
+      }
+    ]
+  },
+  "tuning": {
+    "best_params": {
+      "min_samples_leaf": 100,
+      "max_iter": 200,
+      "max_depth": 5,
+      "learning_rate": 0.2,
+      "l2_regularization": 0.1
+    },
+    "cv_f1": 0.9997,
+    "test": {
+      "train_accuracy": 1.0,
+      "train_precision": 1.0,
+      "train_recall": 1.0,
+      "train_f1": 1.0,
+      "test_accuracy": 0.9999,
+      "test_precision": 1.0,
+      "test_recall": 0.9998,
+      "test_f1": 0.9999,
+      "test_roc_auc": 1.0,
+      "f1_gap_train_minus_test": 0.0001,
+      "fit_seconds": 3.55,
+      "predict_seconds": 0.31,
+      "cv_f1": 0.9997
+    }
+  },
+  "final": {
+    "name": "GradientBoosting (baseline)",
+    "metrics": {
+      "test_accuracy": 0.9999,
+      "test_precision": 1.0,
+      "test_recall": 0.9998,
+      "test_f1": 0.9999,
+      "test_roc_auc": 1.0,
+      "external_accuracy": 0.5034,
+      "external_precision": 0.4882,
+      "external_recall": 0.9988,
+      "external_f1": 0.6558,
+      "external_roc_auc": 0.6846
+    },
+    "threshold_table": [
+      {
+        "threshold": 0.1,
+        "precision": 0.9999,
+        "recall": 0.9998,
+        "f1": 0.9999
+      },
+      {
+        "threshold": 0.15,
+        "precision": 1.0,
+        "recall": 0.9998,
+        "f1": 0.9999
+      },
+      {
+        "threshold": 0.2,
+        "precision": 1.0,
+        "recall": 0.9998,
+        "f1": 0.9999
+      },
+      {
+        "threshold": 0.25,
+        "precision": 1.0,
+        "recall": 0.9998,
+        "f1": 0.9999
+      },
+      {
+        "threshold": 0.3,
+        "precision": 1.0,
+        "recall": 0.9998,
+        "f1": 0.9999
+      },
+      {
+        "threshold": 0.35,
+        "precision": 1.0,
+        "recall": 0.9998,
+        "f1": 0.9999
+      },
+      {
+        "threshold": 0.4,
+        "precision": 1.0,
+        "recall": 0.9998,
+        "f1": 0.9999
+      },
+      {
+        "threshold": 0.45,
+        "precision": 1.0,
+        "recall": 0.9998,
+        "f1": 0.9999
+      },
+      {
+        "threshold": 0.5,
+        "precision": 1.0,
+        "recall": 0.9998,
+        "f1": 0.9999
+      },
+      {
+        "threshold": 0.55,
+        "precision": 1.0,
+        "recall": 0.9998,
+        "f1": 0.9999
+      },
+      {
+        "threshold": 0.6,
+        "precision": 1.0,
+        "recall": 0.9998,
+        "f1": 0.9999
+      },
+      {
+        "threshold": 0.65,
+        "precision": 1.0,
+        "recall": 0.9998,
+        "f1": 0.9999
+      },
+      {
+        "threshold": 0.7,
+        "precision": 1.0,
+        "recall": 0.9998,
+        "f1": 0.9999
+      },
+      {
+        "threshold": 0.75,
+        "precision": 1.0,
+        "recall": 0.9997,
+        "f1": 0.9999
+      },
+      {
+        "threshold": 0.8,
+        "precision": 1.0,
+        "recall": 0.9997,
+        "f1": 0.9998
+      },
+      {
+        "threshold": 0.85,
+        "precision": 1.0,
+        "recall": 0.9997,
+        "f1": 0.9998
+      },
+      {
+        "threshold": 0.9,
+        "precision": 1.0,
+        "recall": 0.9997,
+        "f1": 0.9998
+      }
+    ],
+    "permutation_importance": {
+      "support_calls": 0.1557,
+      "age": 0.1078,
+      "total_spend": 0.102,
+      "contract_length": 0.0806,
+      "payment_delay": 0.0756,
+      "last_interaction": 0.0573,
+      "gender": 0.0557,
+      "tenure": 0.0293,
+      "usage_frequency": 0.0202,
+      "subscription_type": 0.0077
+    }
+  },
+  "logreg_coefficients": {
+    "contract_length_Quarterly": -3.186,
+    "contract_length_Annual": -3.1721,
+    "age_group_40-49": -2.5849,
+    "usage_frequency": -1.8704,
+    "age_group_30-39": -1.1622,
+    "age_group_50-59": -0.3572,
+    "total_spend": -0.3325,
+    "support_calls_per_month": -0.0631,
+    "tenure": 0.0068,
+    "avg_monthly_spend": 0.1225,
+    "engagement_score": 0.1285,
+    "tenure_group_49+": 0.4111,
+    "tenure_group_25-36": 0.4184,
+    "tenure_group_37-48": 0.4278,
+    "age_group_18-29": 0.4668,
+    "tenure_group_0-12": 0.541,
+    "last_interaction": 0.6644,
+    "gender_Male": 0.755,
+    "subscription_type_Premium": 0.8846,
+    "subscription_type_Standard": 0.8987,
+    "age": 0.9249,
+    "tenure_group_13-24": 1.0084,
+    "subscription_type_Basic": 1.0234,
+    "payment_delay": 1.0349,
+    "gender_Female": 2.0516,
+    "support_calls": 2.7437,
+    "usage_per_spend": 3.9292,
+    "age_group_60+": 6.4441,
+    "contract_length_Monthly": 9.1647
+  }
+}

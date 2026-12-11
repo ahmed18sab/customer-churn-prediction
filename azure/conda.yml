@@ -1,0 +1,13 @@
+name: churn-endpoint
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - scikit-learn==SKLEARN_VERSION
+      - pandas==PANDAS_VERSION
+      - numpy==NUMPY_VERSION
+      - scipy==SCIPY_VERSION
+      - joblib==JOBLIB_VERSION
+      - azureml-inference-server-http
