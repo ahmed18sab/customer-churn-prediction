@@ -29,7 +29,7 @@ from azure.ai.ml.entities import (CodeConfiguration, Environment, ManagedOnlineD
                                   ManagedOnlineEndpoint, Model)
 from azure.identity import DefaultAzureCredential, InteractiveBrowserCredential
 
-SUBSCRIPTION_ID = "7efc0501-2f36-41ca-84e1-0338fa118cc3"
+SUBSCRIPTION_ID = "YOUR_SUBSCRIPTION_ID"
 RESOURCE_GROUP = "churn-rg"
 WORKSPACE = "churn-ws"
 
